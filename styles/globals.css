@@ -1,4 +1,15 @@
-*, *::before, *::after { box-sizing: border-box; }
-html { min-inline-size: 320px; }
-body { margin: 0; }
-button { font: inherit; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-inline-size: 320px;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
